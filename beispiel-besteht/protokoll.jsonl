@@ -1,0 +1,10 @@
+{"wann": "2026-10-18T07:15:00+02:00", "datei": "quellen/2026/10/2026-10-18T07-15-00_sauerteig.md", "quelle": "q-2026-10-18-071500", "wer": "mensch"}
+{"wann": "2026-10-18T07:16:10+02:00", "datei": "themen/brot-backen.md", "quelle": "q-2026-10-18-071500", "wer": "carl"}
+{"wann": "2026-11-03T08:15:00+01:00", "datei": "quellen/2026/11/2026-11-03T08-15-00_giessplan.md", "quelle": "q-2026-11-03-081500", "wer": "mensch"}
+{"wann": "2026-11-03T08:15:00+01:00", "datei": "quellen/2026/11/2026-11-03T08-15-00_giessplan-2.md", "quelle": "q-2026-11-03-081500-2", "wer": "mensch"}
+{"wann": "2026-11-03T08:20:00+01:00", "datei": "themen/gemeinschaftsgarten.md", "quelle": ["q-2026-11-03-081500", "q-2026-11-03-081500-2"], "wer": "carl"}
+{"wann": "2026-11-12T18:30:00+01:00", "datei": "quellen/2026/11/2026-11-12T18-30-00_kette.md", "quelle": "q-2026-11-12-183000", "wer": "mensch"}
+{"wann": "2026-11-13T19:05:00+01:00", "datei": "themen/werkstatt/fahrrad.md", "quelle": "q-2026-11-12-183000", "wer": "mensch"}
+{"wann": "2026-11-20T09:00:00+01:00", "datei": "quellen/2026/11/2026-11-20T09-00-00_gespraech.md", "quelle": "q-2026-11-20-090000", "wer": "carl"}
+{"wann": "2026-11-20T09:02:00+01:00", "datei": "kern.md", "quelle": ["q-2026-10-18-071500", "q-2026-11-03-081500", "q-2026-11-12-183000", "q-2026-11-20-090000"], "wer": "mensch"}
+{"wann": "2026-11-21T07:00:00+01:00", "datei": "briefe/2026-11-21_wochenrueckblick.md", "quelle": ["q-2026-11-03-081500-2", "q-2026-11-12-183000"], "wer": "carl"}

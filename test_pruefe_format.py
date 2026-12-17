@@ -156,11 +156,10 @@ class GueltigerOrdner(Grundlage):
         code, text = self.lauf()
         zeilen = text.split("\n")
         self.assertEqual(zeilen[0], "Prüfung nach Gedächtnisformat v0")
-        self.assertEqual(zeilen[1], "v0 ist ein Entwurf und nicht veröffentlicht. Das Ergebnis gilt nur für diesen Entwurf.")
-        # Die acht Festlegungen sind Setzungen von Claude, keine Entscheidung von nico. Das sagt jeder Lauf.
+        self.assertEqual(zeilen[1], "v0 ist ein Entwurf. Das Ergebnis gilt nur für diesen Entwurf.")
+        # Jeder Lauf nennt die acht Festlegungen und wo sie stehen.
         self.assertIn("acht Festlegungen", zeilen[2])
-        self.assertIn("stand/claude.md, C33", zeilen[2])
-        self.assertIn("Setzungen von Claude und gelten, bis nico widerspricht", zeilen[2])
+        self.assertIn("format-v0.md", zeilen[2])
         self.assertIn("Wörter kurz erklärt:", text)
         for wort in ("UTF-8:", "JSON:", "Prüfsumme (SHA-256):", "Symbolischer Link:", "Kopf:", "Rückgabewert:"):
             self.assertIn("  " + wort, text)

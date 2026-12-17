@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Baut die zwei Beispielordner zu format-v0.md und belegt, was der Text und pruefe_format.py über sie sagen.
 
-Aufruf im Ordner bicycle-design/:
-    python3 -B ergebnisse/pinnwand/c1-gedaechtnisformat/beispiele.py --bauen [<Ordner>]
+Aufruf:
+    python3 -B beispiele.py --bauen [<Ordner>]
         legt beispiel-besteht/ und beispiel-scheitert/ in <Ordner> an, ohne Angabe neben diesem Skript. Gibt es einen
         der beiden dort schon, bricht das Skript ab und ändert nichts.
-    python3 -B ergebnisse/pinnwand/c1-gedaechtnisformat/beispiele.py > ergebnisse/pinnwand/c1-gedaechtnisformat/lauf-beispiele.txt
+    python3 -B beispiele.py > lauf-beispiele.txt
         prüft die Ordner neben diesem Skript in den Schritten 0 bis 7 (siehe pruefen()) und endet mit 0, wenn jede
         Erwartung erfüllt ist, sonst mit 1.
 
@@ -1023,7 +1023,7 @@ def pruefen():
 
     print("Lauf: Beispielordner zu format-v0.md")
     print(f"Python {sys.version.split()[0]}. Diese Datei ist die Ausgabe von beispiele.py (liegt daneben).")
-    print("Befehl im Ordner bicycle-design/: python3 -B ergebnisse/pinnwand/c1-gedaechtnisformat/beispiele.py")
+    print("Befehl im Ordner bicycle-design/: python3 -B beispiele.py")
     print()
 
     print("0. Nennen format-v0.md und dieses Skript dieselben Regeln?")

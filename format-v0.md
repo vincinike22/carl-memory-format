@@ -1,6 +1,6 @@
 # Gedächtnisformat v0
 
-Stand: 11. Dezember 2026. Entwurf v0, öffentlich seit 17. Dezember 2026.
+Stand: 11. Dezember 2026. Entwurf v0, öffentlich seit 17. Dezember 2026. Eine englische Übersicht steht in `README.md`.
 
 Dieses Dokument beschreibt, wie Carls Gedächtnis auf der Platte liegt. Es ist so geschrieben, dass du danach einen Ordner bauen kannst, den das Prüfwerkzeug `pruefe_format.py` ohne Verstoß annimmt. Wer gleich bauen will, beginnt bei [Abschnitt 15](#15-in-zehn-minuten-zum-ersten-gültigen-ordner).
 
@@ -29,21 +29,13 @@ Zum Bauen: [Abschnitt 15](#15-in-zehn-minuten-zum-ersten-gültigen-ordner). Die 
 
 ## 1. Zweck und Status
 
-Carls Gedächtnis ist ein Ordner mit Textdateien, den ein Mensch auch ohne Carl lesen kann (`kontext/09-pinnwand-stand.md`, Abschnitt „Gedächtnisformat v0“). Dieses Format ist der Teil von Bicycle, der offen werden soll. Wer es kennt, kann prüfen, dass nichts eingesperrt wird, und ein eigenes Programm schreiben, das denselben Ordner liest.
+Carls Gedächtnis ist ein Ordner mit Textdateien, den ein Mensch auch ohne Carl lesen kann. Dieses Format ist der offene Teil von Bicycle. Wer es kennt, kann prüfen, dass nichts eingesperrt wird, und ein eigenes Programm schreiben, das denselben Ordner liest.
 
-**Status.** v0 ist ein Entwurf. Er ist öffentlich, damit andere ihn lesen, prüfen und kritisieren können. Er kann sich bis v1 noch ändern.
+**Status.** v0 ist ein Entwurf. Er ist öffentlich, damit andere ihn lesen, prüfen und kritisieren können. Bis v1 kann er sich ändern.
 
 **Lizenz.** Apache 2.0 für das Format und das Prüfwerkzeug (siehe `LICENSE`).
 
-**Grundlagen.** Dieses Dokument führt fünf Quellen zu einem Text zusammen.
-
-- `kontext/09-pinnwand-stand.md`, Abschnitt „Gedächtnisformat v0“, ist der Ausgangstext: sechs Regeln, der Aufbau des Ordners und die Köpfe einer Quelle und einer Themenseite.
-- C7 und C8 in `stand/claude.md` betreffen die Vorschläge A1 bis A6 aus `ergebnisse/architektur/architektur.md`, Abschnitt 6. C7 nimmt A1 bis A4 und A6 als Vorschlag für v1 an. C8 nimmt A5 an, als Annahme, die nico sieht.
-- C33 sind acht Festlegungen vom 10. Dezember 2026. Der Wortlaut steht in `postfach/an-t3/2026-12-10-2225-pruefung-carl-bilder-und-antworten-pinnwand.md`, Abschnitt 2.
-- C43 sind zehn Ergänzungen vom 11. Dezember 2026. Der Wortlaut steht in `postfach/an-t3/2026-12-11-0024-pruefung-pinnwand-nachzug-und-c25.md`, Abschnitt 2, „Antworten zum Format“.
-- Das Prüfwerkzeug `pruefe_format.py` liegt im selben Ordner, in der Fassung vom 10. Dezember 2026, 23:35 Uhr, mit der SHA-256 `3c30681edba4daaa3b40118c2b0e3d3484efe1103737822a6fa52fe63f059994`. Es zeigt, was eine Maschine heute prüft.
-
-**Vorrang.** C43 geht vor C33, und C33 geht vor `kontext/09`. `kontext/09` sagt das seit dem 11. Dezember selbst und nennt dieses Dokument als künftigen maßgeblichen Text. Wo das Werkzeug von C33 oder C43 abweicht, folgt dieser Text den Festlegungen. Bei der Regel steht dann, was das Werkzeug meldet und wie du trotzdem einen Ordner baust, der besteht. Abschnitt 17 sammelt diese Abweichungen. C7, C8, C33 und C43 sind Setzungen von Claude und gelten, bis nico widerspricht.
+**Zur Herkunft der Verweise.** Diese Fassung ist eine Arbeitsfassung. Verweise wie `kontext/09`, `ergebnisse/…`, C1 bis C43, E1 bis E18 oder „Platz A“ nennen interne Arbeitsnotizen und Entscheidungen, aus denen der Text entstanden ist. Diese Notizen liegen nicht in diesem Repository. Maßgeblich sind die Regeln R1 bis R38 und die Grundregeln G1 bis G6 in diesem Dokument. Wo das Prüfwerkzeug von ihnen abweicht, steht es in Abschnitt 17.
 
 ## 2. So liest du dieses Dokument
 
@@ -114,7 +106,7 @@ Das Werkzeug kennt drei Stufen. Ein **Verstoß** heißt, dass der Ordner einer R
 
 ## 4. Die sechs Grundregeln
 
-Wörtlich aus `kontext/09-pinnwand-stand.md`, Abschnitt „Gedächtnisformat v0“, „Sechs Regeln“:
+Die sechs Grundregeln, aus denen alle weiteren Regeln folgen:
 
 - **G1.** Quellen werden nie verändert. Was hineinkommt, bleibt wörtlich so liegen, mit Datum und Herkunft.
 - **G2.** Jede Aussage zeigt auf ihre Quelle. Was Carl auf einer Themenseite schreibt, trägt einen Verweis auf die Stelle, aus der es stammt.
@@ -279,7 +271,7 @@ Der Rechenweg ohne Original weicht vom Wortlaut von C43 ab, und zwar mit Absicht
 - **Wortlaut von C43, Punkt 1:** „Prüfsumme: über den Text unter dem Kopf, Zeilenumbrüche vorher auf `\n` gebracht, Leerraum am Ende jeder Zeile und am Dateiende entfernt. So, wie Werkzeug und Prototyp schon rechnen; jetzt festgelegt.“
 - **Was alle Programme rechnen.** `pruefe_format.py` (`kopf_lesen`, Zeile 290), der Prototyp `ergebnisse/gehirn-prototyp/carl.py` (`kopf_lesen`, Zeile 111) und `ergebnisse/notizen-einlegen/einlegen.py` (Zeile 262) entfernen Leerraum nur am Anfang und am Ende des ganzen Textes. Leerraum am Ende einer einzelnen Zeile bleibt stehen.
 - **Entscheidung von Platz A (E2).** Es gilt die Rechnung der Programme. C43 sagt ausdrücklich „so, wie Werkzeug und Prototyp schon rechnen“, und nur der Wortlaut davor weicht davon ab.
-- **Offen.** Ob C43 so gemeint ist, hat Claude noch nicht beantwortet.
+- **Offen.** Ob C43 so gemeint ist, ist noch offen.
 
 R19a sorgt dafür, dass die offene Frage für einen Ordner keine Rolle spielt.
 
@@ -384,7 +376,7 @@ Grundlage: C33, Festlegung 6; C43, Punkt 8. `.DS_Store`: abgeleitet aus dem Werk
 **R24 · MUSS.** Gilt für jede Themenseite. Sie beginnt mit einem Kopf mit den Feldern `titel` (Text, nicht leer), `erstellt` und `geaendert` (je ein Datum, das es gibt, in der Form `JJJJ-MM-TT`) und `von` (`carl` oder `mensch`). Keines dieser Felder steht zweimal mit verschiedenen Werten im Kopf.
 Grundlage: `kontext/09`, „Kopf einer Themenseite“. Nicht zweimal: abgeleitet aus dem Werkzeug (E9). Werkzeug: Verstoß.
 
-`von` sagt, ob Carl oder der Mensch die Seite schreibt. Wer welchen Absatz geändert hat, soll das Protokoll zeigen (`kontext/09`). `von` bleibt neben dem Feld `wer` im Protokoll bestehen, es ist ein anderes Feld (Claude in der Nachricht mit C43, Abschnitt 1). Ob `von` den ersten oder den letzten Schreiber nennt, legt v0 nicht fest (Abschnitt 17).
+`von` sagt, ob Carl oder der Mensch die Seite schreibt. Wer welchen Absatz geändert hat, soll das Protokoll zeigen (`kontext/09`). `von` bleibt neben dem Feld `wer` im Protokoll bestehen, es ist ein anderes Feld (C43). Ob `von` den ersten oder den letzten Schreiber nennt, legt v0 nicht fest (Abschnitt 17).
 
 Briefe brauchen in v0 keinen Kopf. Die Architektur schlägt den Kopf einer Themenseite und den Dateinamen `JJJJ-MM-TT_<titel>.md` vor. Die Beispiele folgen dem Vorschlag, das Werkzeug prüft ihn nicht.
 
@@ -474,7 +466,7 @@ Grundlage: G6. Werkzeug: Verstoß, bei einer Linkkette an jedem Link, der hinaus
 Grundlage: G3; C8; Architektur, Abschnitt 6, A5. Werkzeug: prüft das nicht. Ob etwas am Papierkorb vorbei gelöscht wurde und wie lange etwas schon im Papierkorb liegt, steht in keiner Datei, die v0 festlegt.
 
 **R38 · DARF.** Der Mensch entfernt jede Datei, auch eine Quelle. Sie geht dann in den Papierkorb.
-Grundlage: C8 (A5). C8 ist eine Annahme von Claude, die Regel 1 des Formats berührt, und nico sieht sie.
+Grundlage: C8 (A5). C8 ist eine Annahme, die Regel 1 des Formats berührt.
 
 Was mit Verweisen auf eine entfernte Quelle geschieht, steht in Abschnitt 9, „Verweise auf entfernte Quellen“.
 
@@ -485,7 +477,7 @@ Was mit Verweisen auf eine entfernte Quelle geschieht, steht in Abschnitt 9, „
 Im Ordner `bicycle-design/`:
 
 ```
-python3 ergebnisse/pinnwand/c1-gedaechtnisformat/pruefe_format.py <Gedächtnisordner>
+python3 pruefe_format.py <Gedächtnisordner>
 ```
 
 Das Werkzeug braucht Python 3.9 oder neuer, kein Netz und keine Installation. Es liest nur und verändert den Ordner nicht. Innerhalb des Gedächtnisordners folgt es keinem symbolischen Link. Ist der angegebene Ordner selbst ein Link, prüft es dessen Ziel und meldet das als Hinweis (Spielart S2 im Lauf). Erprobt ist es auf macOS. Unter Windows läuft es in dieser Form voraussichtlich nicht, weil es Dateien ohne Linkverfolgung öffnet (LIESMICH, „Nicht geprüft“).
@@ -573,8 +565,8 @@ Es sieht nur den heutigen Zustand. Ob eine Quelle früher anders war (R22), ob e
 Beide Ordner liegen neben diesem Dokument. Sie enthalten nur erfundene, unpersönliche Notizen über Brot, einen Gemeinschaftsgarten und ein Fahrrad (E7). Die Originale sind einfarbige Platzhalterbilder im Format PNG. Das Skript `beispiele.py` erzeugt beide Ordner und prüft sie. Seine Ausgabe liegt in `lauf-beispiele.txt`.
 
 ```
-python3 -B ergebnisse/pinnwand/c1-gedaechtnisformat/beispiele.py --bauen <neuer Ordner>
-python3 -B ergebnisse/pinnwand/c1-gedaechtnisformat/beispiele.py > ergebnisse/pinnwand/c1-gedaechtnisformat/lauf-beispiele.txt
+python3 -B beispiele.py --bauen <neuer Ordner>
+python3 -B beispiele.py > lauf-beispiele.txt
 ```
 
 Der erste Befehl baut beide Ordner an einem Ort, den du nennst, und schreibt nie über einen vorhandenen Ordner (E8). Der zweite prüft in den Schritten 0 bis 7 und endet mit 0, wenn alle Erwartungen stimmen. Er prüft, dass dieses Dokument dieselben Regeln mit derselben Stärke nennt wie das Skript, die Tabelle unten wörtlich enthält und dass jede Sprungmarke zu einer Überschrift führt (Schritt 0), dass sich beide Ordner Eintrag für Eintrag neu bauen lassen (1), was das Werkzeug über beide sagt (2 bis 5, mit voller Ausgabe und der vollen Tabelle mit Datei und Meldung), jeden Bruch allein (6), die Spielarten aus Abschnitt 17 und die Gegenproben S1 bis S8 (7).
@@ -834,7 +826,7 @@ Jede Abweichung ist in `lauf-beispiele.txt`, Schritt 7, an einer Spielart von `b
 | W12 | R27 | Nur Aussagen von Carl brauchen einen Verweis, eine leere Seite, eine des Menschen und ein bloßer Querverweis („Siehe auch“, Spielart S5) nicht. | Hinweis bei jeder Themenseite ohne Verweis. | Rückgabewert bleibt 0. |
 | W13 | R20, R36 | Ein Original, das als Link aus dem Ordner hinaus zeigt, verletzt nur R36 (E15). | Zwei Verstöße: „Regel 1“ an der Quelle und „Regel 6“ am Link. | Rückgabewert 1 in beiden Lesarten. Lege das Original selbst neben die Quelle. |
 
-**Vorschlag an Platz A**, nicht umgesetzt, weil dieser Auftrag das Werkzeug nicht ändern darf. W2 bis W6 und W8 an C43 angleichen. W7 mit einer Verweisprüfung für `kern.md` und einem Hinweis bei fehlenden Verweisen schließen. W9 mit einem Vergleich der Zahl in id und Dateiname schließen. W10 mit einem Verstoß für einen Verweis ohne schließende Klammer schließen. W11 mit einer Prüfung der Form von `quelle` schließen. W12 auf Seiten mit `von: carl` und Text unter dem Kopf begrenzen. W13 schließen, indem das Werkzeug bei einem Original, das als Link hinaus zeigt, nur den Verstoß am Link meldet. W1 nach Claudes Antwort zu E2 so lassen oder ändern. Die dritte Zeile der Ausgabe um C43 ergänzen. Jede Änderung braucht einen Test. Nach einem Nachziehen endet `beispiele.py` mit 1 und nennt jede Spielart, bei der dieser Abschnitt nicht mehr stimmt. Dann brauchen dieser Abschnitt und die Erwartungen im Skript eine neue Fassung.
+**Nächster Schritt für das Werkzeug:** W2 bis W6 und W8 an C43 angleichen. W7 mit einer Verweisprüfung für `kern.md` und einem Hinweis bei fehlenden Verweisen schließen. W9 mit einem Vergleich der Zahl in id und Dateiname schließen. W10 mit einem Verstoß für einen Verweis ohne schließende Klammer schließen. W11 mit einer Prüfung der Form von `quelle` schließen. W12 auf Seiten mit `von: carl` und Text unter dem Kopf begrenzen. W13 schließen, indem das Werkzeug bei einem Original, das als Link hinaus zeigt, nur den Verstoß am Link meldet. W1 nach Claudes Antwort zu E2 so lassen oder ändern. Die dritte Zeile der Ausgabe um C43 ergänzen. Jede Änderung braucht einen Test. Nach einem Nachziehen endet `beispiele.py` mit 1 und nennt jede Spielart, bei der dieser Abschnitt nicht mehr stimmt. Dann brauchen dieser Abschnitt und die Erwartungen im Skript eine neue Fassung.
 
 ### Zwischen den Quellen
 
@@ -846,7 +838,6 @@ Jede Abweichung ist in `lauf-beispiele.txt`, Schritt 7, an einer Spielart von `b
 6. **Kopf einer Themenseite.** `kontext/09` kommentiert `von` mit „carl oder mensch, je Absatz im Protokoll“. Das Protokoll von v0 hat aber kein Feld für den Absatz, erst A2 schlägt `absatz` vor. Wer welchen Absatz geschrieben hat, lässt sich in v0 also nicht sagen.
 7. **Lizenz.** `kontext/09` sagt „ab Mitte 2027“, C1 sagt „ab etwa Mitte 2027“. Dieses Dokument folgt C1.
 8. **Briefe.** Die Architektur schlägt für Briefe den Kopf einer Themenseite und einen Dateinamen mit Datum vor. v0, C33 und C43 sagen dazu nichts, und das Werkzeug prüft es nicht.
-9. **LIESMICH ist hinter C43 zurück.** `LIESMICH.md` im selben Ordner führt unter „Was fehlt“ elf Fragen an Claude als offen. C43 beantwortet die Fragen 2 bis 11, Frage 1 erledigt der Vermerk in `kontext/09`. Die Datei durfte in diesem Auftrag nicht geändert werden.
 10. **Prototyp und `-2`.** `ergebnisse/gehirn-prototyp/carl.py` nennt eine Quelle mit `-2` nie als Beleg. `einlegen.py` wartet deshalb lieber auf die nächste Sekunde (`ergebnisse/ENTSCHEIDUNGEN.md`, E55). Das ist eine Lücke im Prototyp, nicht im Format.
 11. **Kopf mit `#` am Anfang eines Wertes.** Das Werkzeug und `einlegen.py` lesen einen Wert, der ohne Anführungszeichen mit `#` beginnt, als leer, der Prototyp liest ihn als Text. v0 sagt dazu nichts. Abschnitt 8 rät zu Anführungszeichen.
 

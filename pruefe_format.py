@@ -4,11 +4,8 @@
 Aufruf:
     python3 pruefe_format.py <Gedächtnisordner>
 
-Grundlage ist der Entwurf in kontext/09-pinnwand-stand.md, Abschnitt „Gedächtnisformat v0“, und dazu
-acht Festlegungen von Claude vom 10. Dezember 2026 (stand/claude.md, Entscheidung C33; Wortlaut in
-postfach/an-t3/2026-12-10-2225-pruefung-carl-bilder-und-antworten-pinnwand.md, Abschnitt 2). Die
-Festlegungen sind Setzungen von Claude und gelten, bis nico widerspricht.
-v0 ist ein Entwurf und nicht veröffentlicht. Jedes Ergebnis gilt nur für diesen Entwurf.
+Grundlage ist der Entwurf v0 (format-v0.md) mit den acht Festlegungen dazu vom 10. Dezember 2026.
+v0 ist ein Entwurf. Jedes Ergebnis gilt nur für diesen Entwurf.
 Das Werkzeug braucht nur Python 3.9 und dessen Standardbibliothek.
 
 Nur lesen: Das Werkzeug öffnet keine Datei zum Schreiben und legt nichts an. Es öffnet den angegebenen
@@ -106,7 +103,7 @@ SPEC = "kontext/09-pinnwand-stand.md, Abschnitt „Gedächtnisformat v0“"
 
 
 def festlegung(nr):
-    """So heißt in einer Meldung eine der acht Festlegungen zu v0 (stand/claude.md, C33)."""
+    """So heißt in einer Meldung eine der acht Festlegungen zu v0 (format-v0.md)."""
     return f"Festlegung {nr} zu v0"
 
 
@@ -165,9 +162,9 @@ OFFEN = (
     f"{TEXT_GRENZE // (1024 * 1024)} Megabyte. Ist eine größer, endet der Lauf als unvollständig.",
 )
 
-ENTWURF = "v0 ist ein Entwurf und nicht veröffentlicht. Das Ergebnis gilt nur für diesen Entwurf."
+ENTWURF = "v0 ist ein Entwurf. Das Ergebnis gilt nur für diesen Entwurf."
 FESTGELEGT = ("Geprüft wird nach dem Entwurf und nach acht Festlegungen dazu vom 10. Dezember 2026 "
-              "(stand/claude.md, C33). Die Festlegungen sind Setzungen von Claude und gelten, bis nico widerspricht.")
+              "(format-v0.md). Sie gelten bis v1.")
 
 WOERTER = (
     "UTF-8: die übliche Art, Text zu speichern, die jedes heutige Textprogramm lesen kann.",
