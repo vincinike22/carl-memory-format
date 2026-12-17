@@ -1023,7 +1023,7 @@ def pruefen():
 
     print("Lauf: Beispielordner zu format-v0.md")
     print(f"Python {sys.version.split()[0]}. Diese Datei ist die Ausgabe von beispiele.py (liegt daneben).")
-    print("Befehl im Ordner bicycle-design/: python3 -B beispiele.py")
+    print("Befehl: python3 -B beispiele.py")
     print()
 
     print("0. Nennen format-v0.md und dieses Skript dieselben Regeln?")
